@@ -7,6 +7,8 @@
 ## AIM:
 To write a Java program to solve the N Queens problem using the backtracking approach by placing N queens on an N × N chessboard such that no two queens attack each other.
 
+https://private-user-images.githubusercontent.com/102199432/507979168-96aacb61-4f34-423f-b324-5e34454e42b8.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc3Njg2MTEsIm5iZiI6MTc5Nzc2ODMxMSwicGF0aCI6Ii8xMDIxOTk0MzIvNTA3OTc5MTY4LTk2YWFjYjYxLTRmMzQtNDIzZi1iMzI0LTVlMzQ0NTRlNDJiOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjIwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIyMFQxMjA1MTFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iODVlNGMwMmQ3OGNmMzA2ZjI1MjYxNmM1YmJjYjI0NjVmNGNjNDRmMzQyNTQ0NDQ4MzkyOGJmNzlmNGQ4NGQ5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.N3UvkBtoP08UmbZq2Ha0rA0QxM4pCED88AwL-LpeiEM
+
 ## Algorithm
 1. Read the value of N from the user, where N must be between 1 and 4.
 2. Initialize an N × N chessboard with all cells set to 0.
